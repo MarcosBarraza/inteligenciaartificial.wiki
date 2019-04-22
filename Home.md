@@ -1,34 +1,26 @@
-Welcome to the inteligencia Artificial wiki!
-
+Visión
+Naturaleza de la luz
 De acuerdo con la física clásica existen diferencias claras entre onda y partícula. 
 Una partícula tiene una posición definida en el espacio y tiene masa mientras que una onda se extiende en el espacio caracterizándose por tener una velocidad definida y masa nula.
 “concepto de la mecánica cuántica según el cual no hay diferencias fundamentales entre partículas y ondas: 
 las partículas pueden comportarse como ondas y viceversa”.
 
-. En 1924 en su tesis doctoral, inspirada en experimentos sobre la difracción de electrones, propuso la existencia de ondas de materia, es decir que toda materia tenía una onda asociada a ella
+. En 1924  inspirados en experimentos sobre la difracción de electrones, se propuso la existencia de ondas de materia, es decir que toda materia tenía una onda asociada a ella
 
-∙ La luz cromática es el color, y abarca una banda estrecha del electromagnético.
-espectro
+∙ La luz cromática es el color, y abarca una banda estrecha del espectro electromagnético.
+
 ∙ Las cantidades básicas determinan la luz cromática:
 ∙ **Radiación**: cantidad total de energía de la fuente de luz. Medido en vatios [W]
 ∙ **Luminiscencia**: la cantidad de energía que percibe un observador. Medido en lúmenes [lm]
 ∙ **Brillo**: Analógico a la intensidad acromática. Subjetivo y difícil de medir.
+∙ **Absorción**: la luz se detiene en el objeto y no refleja ni refracta, haciéndolo parecer oscuro.
+∙ **Reflexión **(sobre una superficie lisa): la luz rebota en la Superficie de un material en un ángulo igual al incidente.
+ (como en un espejo).
+∙ **Dispersión** (reflexión sobre una superficie rugosa): la luz rebota en muchas direcciones
+∙ **Transmisión**: la luz viaja a través del objeto. Ejemplo: Vaso.
+∙ **Refracción**: Cambios en la velocidad de onda cuando la luz transmite a través de un material diferente provoca distorsiones del camino original.
+∙ **Difracción**: Doblado de la luz alrededor de las esquinas de un Obstáculo o una abertura.
 
-
-∙ **Absorción**: la luz se detiene en el objeto y no refleja
-O refractar, haciéndolo parecer oscuro.
-∙ **Reflexión **(sobre una superficie lisa): la luz rebota en el
-Superficie de un material en un ángulo igual al incidente.
-ángulo (como en un espejo).
-∙ **Dispersión** (reflexión sobre una superficie rugosa): la luz rebota en
-muchas direcciones
-∙ **Transmisión**: la luz viaja a través del objeto. Ejemplo:
-Vaso.
-∙ **Refracción**: Cambios en la velocidad de onda cuando la luz transmite.
-a través de un material diferente provoca distorsiones de la
-camino original.
-∙ **Difracción**: Doblado de la luz alrededor de las esquinas de un
-Obstáculo o una abertura.
 El color que percibimos en un objeto está determinado por la naturaleza de la luz reflejada
 por el objeto.
 ∙ Por lo tanto, el color de un objeto está determinado por
@@ -40,8 +32,9 @@ por el objeto.
 ∙ Las propiedades de reflexión están determinadas por
 ∙ Pigmentos químicos
 ∙ Estructuras físicas de superficie.
-∙ Juntos, esto determina qué longitudes de onda se reflejan, absorben o transmiten.
-∙ La forma en que realmente percibimos el color es complicada. Dos teorías complementarias:
+∙ esto determina qué longitudes de onda se reflejan, absorben o transmiten.
+∙ La forma en que realmente percibimos el color es complicada. 
+Dos teorías complementarias:
 Tricromacia y opacidad al color.
 
 ∙ Pigmentos químicos
@@ -49,8 +42,11 @@ Tricromacia y opacidad al color.
 Como las clorofilas se degradan en otoño, Pigmentos ocultos de las xantofilas amarillas. y el betacaroteno naranja se revelan. ∙
 ∙ Estructuras físicas de superficie.
 
- El cielo ∙ Cuando el sol está alto en el cielo: el parte azul (longitudes de onda más cortas) son dispersado de partículas de aire más de luz roja. (Técnicamente, el cielo es violeta, pero lo percibimos como azul. 
-∙ Al atardecer: Más ambiente para propagarse a través de, por lo tanto la mayoría de los La luz azul se dispersa, revelando el rojo. ligero.
+El cielo 
+∙ Cuando el sol está alto en el cielo: 
+la parte azul (longitudes de onda más cortas) son dispersado de partículas de aire más de luz roja. (Técnicamente, el cielo es violeta, pero lo percibimos como azul. 
+∙ Al atardecer: 
+Más ambiente para propagarse a través de, por lo tanto la mayoría de La luz azul se dispersa, revelando el rojo. 
 
 La retina es responsable de la detección de luz en el ojo.
 ∙ Dos tipos de detectores: cañas y conos.
@@ -71,11 +67,10 @@ Siente la diferencia (M + L) -S
 ∙ La respuesta de los conos S, M y L es
 Se muestra en la figura de la derecha.
 ∙ Esto puede explicar algunos aspectos del color.
-ceguera y color despues de imagenes
 
-Opencv
 RGB: Probablemente el espacio de color más popular. 
-Es sinónimo de rojo, verde y azul. En este espacio de color, cada color se representa como una combinación ponderada de rojo, verde y azul. 
+Es sinónimo de rojo, verde y azul. 
+En este espacio de color, cada color se representa como una combinación ponderada de rojo, verde y azul. 
 Por lo tanto, cada valor de píxel se representa como una tupla de tres números correspondientes a rojo, verde y azul. 
 Cada valor oscila entre 0 y 255.
 
@@ -94,7 +89,7 @@ La luz acromática es luz sin color, escala de grises, etc. Se caracteriza por s
  NGL=TALAMO
 con las células ganglionares después las células y, más atrás, los fotorreceptores (conos y bastones), los cuales transducen la energía lumínica en impulsos bioeléctricos.
 
- Estos impulsos (una determinada tasa de impulsos) son transmitidos a las células bipolares y de éstas a las células ganglionares, cuyos axones se reúnen para formar el Nervio óptico, el cual escapa del globo ocular por el Punto ciego Tampoco debe olvidarse que las células verticales de la retina se hallan interconexionadas lateralmente, mediante las células horizontales y las amacrinas. 
+Estos impulsos (una determinada tasa de impulsos) son transmitidos a las células bipolares y de éstas a las células ganglionares, cuyos axones se reúnen para formar el Nervio óptico, el cual escapa del globo ocular por el Punto ciego Tampoco debe olvidarse que las células verticales de la retina se hallan interconexionadas lateralmente, mediante las células horizontales y las amacrinas. 
 En el Nervio óptico de cada ojo, como se dijo, se hallan separadas las fibras correspondientes a las hemirretinas nasal y temporal.
  Cada uno de los dos nervios ópticos (seccionados en dos haces de fibras) llega hasta el Quiasma óptico, lugar donde se encuentran los Nervios ópticos de los dos ojos y se escinden las fibras correspondientes a las porciones de las hemirretinas nasal (interior) y temporal (exterior) de cada retina. 
 Aquí (Quiasma óptico), las fibras temporales no se cruzan de hemisfero cerebral, mientras que las fibras nasales sí. 
